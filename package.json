@@ -1,0 +1,1 @@
+{"description":"Launch Radar — the pre-token protocol board for make.fun's token-radar-01 bounty.","name":"launch-radar","private":true,"scripts":{"run":"node main.ts","test":"node --test test/model.test.js"},"type":"module","version":"1.0.0"}
